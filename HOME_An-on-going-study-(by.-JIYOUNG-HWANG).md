@@ -15,6 +15,6 @@
 
 - **Association Prescribing pattern and ADR in Asthma**
 
-  * Leader: Kyuri Kim, BE, Hojun Park, BE, Ji Young Hwang, EMT-P
+  * Leader: Kyuri Kim, BE, Hojun Park, BE, Ji Young Hwang, EMT-P, Rae Woong Park, MD, PhD
 
   * Related articles
