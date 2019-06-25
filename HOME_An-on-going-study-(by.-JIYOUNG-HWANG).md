@@ -1,6 +1,6 @@
 - **Conversion of EMR in the ER for the OMOP-CDM in South Korea**
 
-  * Author: Hojun Park, BE, Ji Young Hwang, EMT-P, Junghyun Byun, BE, Rae Woong Park, MD, PhD
+  * Author: Hojun Park, BE, Ji Young Hwang, EMT-P, PhD, Junghyun Byun, BE, Rae Woong Park, MD, PhD
 
   * Related articles
     * [2019 OHDSI in USA Abstract](https://github.com/ABMI/ABMI/blob/master/Academy/OHDSI2019/Abstracts/Hojun%20Park_Conversion%20of%20EMR%20in%20the%20ER%20for%20the%20OMOP-CDM%20in%20South%20Korea_2019symposium.pdf)
@@ -15,6 +15,6 @@
 
 - **Association Prescribing pattern and ADR in Asthma**
 
-  * Leader: Kyuri Kim, BE, Hojun Park, BE, Ji Young Hwang, EMT-P, Rae Woong Park, MD, PhD
+  * Leader: Kyuri Kim, BE, Hojun Park, BE, Ji Young Hwang, EMT-P, PhD, Rae Woong Park, MD, PhD
 
   * Related articles
