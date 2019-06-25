@@ -11,7 +11,7 @@
             Seongwon Lee, PhD, Junggu Choi, BE*, Jong-Hwan Jang, BA, Dukyong Yoon, MD, PhD, Rae Woong Park, MD, PhD
 
   * Related articles
-    * [2019 KOSMI Spring Abstract_Not final](https://github.com/ABMI/ABMI/blob/master/Academy/KOSMI2019Spring/Abstracts/%ED%99%A9%EC%A7%80%EC%98%81_Prediction%20of%20Occurrence%20with%20Severe%20Arrhythmia.pdf)
+    * [2019 KOSMI Spring Abstract_Not final](https://github.com/ABMI/Emergency-medicine/blob/master/2019%20KOSMI_Abstact_HWANGJIYOUNG.pdf)
 
 - **Association Prescribing pattern and ADR in Asthma**
 
