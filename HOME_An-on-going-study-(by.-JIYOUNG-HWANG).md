@@ -1,5 +1,3 @@
-**An on going study (by. JIYOUNG HWANG)**
-
 - **Conversion of EMR in the ER for the OMOP-CDM in South Korea**
 
   * Author: Hojun Park, BE, Ji Young Hwang, EMT-P, Junghyun Byun, BE, Rae Woong Park, MD, PhD
